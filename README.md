@@ -34,15 +34,13 @@ Chicagoland, northern Illinois, northwest Indiana, and southern Wisconsin counti
 - **Map:** discover facilities and, as validated capabilities become available, plan truck-suitable routes.
 - **Yard:** manage vehicle and equipment information.
 
-The first implementation milestone is a tested job-evaluation workflow. Live truck navigation, real-time traffic, community queue intelligence, OCR, broker settlements, and advanced equipment management are later capabilities.
-
 ## Technical direction
 
-The current candidate architecture is a Flutter mobile application, a Django and Django REST Framework backend, PostgreSQL with PostGIS, and open-source mapping and routing components. These choices remain subject to compatibility, licensing, and regional validation. This repository does not claim that a production stack has been deployed.
+The current backend foundation uses Django and Django REST Framework, with a custom account model, driver profiles, fleet configuration records, and a facilities domain with source provenance, verification, schedules, and staged ingestion review. SQLite remains the zero-configuration development/test default. PostgreSQL/PostGIS, Flutter application delivery, production deployment, and live routing remain separate future milestones requiring validation.
 
 ## Repository status
 
-This repository is being initialized. Product requirements and technical specifications are in the planning stage. No production application is represented as complete.
+The Django backend foundation, fleet domain, and facilities domain have been imported into this repository. The repository validation workflow is being established here; CI must pass on this repository before the imported foundation is treated as validated in its new home. No production application or deployment is represented as complete.
 
 The working product name remains **[PRODUCT NAME]** until a final name is approved.
 
